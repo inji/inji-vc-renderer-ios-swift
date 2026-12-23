@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/inji/pixelpass-ios-swift.git",
       "state" : {
-        "revision" : "c444b72ca08bcdf493d32fa93f2493d7800ce019",
-        "version" : "1.0.0-rc.1"
+        "revision" : "7d795d31aa9be89157fe60161eee01380c8cf354",
+        "branch" : "release-1.0.x"
       }
     },
     {
