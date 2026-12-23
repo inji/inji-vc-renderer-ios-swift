@@ -6,7 +6,7 @@ import XCTest
 class MockPixelPass: PixelPass {
     var shouldReturnData: Bool = true
     
-    override func generateQRCode(data: String, ecc: ECC, header: String) -> Data? {
+    override func generateQRCode(data: String, ecc: ECC, header: String, compressionType: CompressionType) -> Data? {
         return shouldReturnData ? "mock-data".data(using: .utf8) : nil
     }
 }
